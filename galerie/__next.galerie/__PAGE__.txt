@@ -1,0 +1,11 @@
+1:"$Sreact.fragment"
+2:I[57404,["/propozice-zavodstrav-next/_next/static/chunks/07rbo1~yt~27-.js","/propozice-zavodstrav-next/_next/static/chunks/00f0vcgp~-ybz.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+:HL["/propozice-zavodstrav-next/images/img_01.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_02.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_03.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_04.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_05.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_06.jpg","image"]
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","div",null,{"className":"page-header","children":[["$","div",null,{"className":"section-label","style":{"display":"block","textAlign":"center"},"children":"Fotografie"}],["$","h1",null,{"children":"Galerie"}],["$","p",null,{"children":"Naše jídelny, pokrmy a cateringové akce"}]]}],["$","div",null,{"className":"photo-banner","style":{"backgroundImage":"url(\"/propozice-zavodstrav-next/images/img_03.jpg\")"}}],["$","section",null,{"style":{"background":"var(--espresso)","padding":"80px 0"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"gallery-grid","children":[["$","div","0",{"className":"gallery-item","children":["$","img",null,{"src":"/propozice-zavodstrav-next/images/img_01.jpg","alt":"Eurogastro jídelna"}]}],["$","div","1",{"className":"gallery-item","children":["$","img",null,{"src":"/propozice-zavodstrav-next/images/img_02.jpg","alt":"Závodní stravování"}]}],["$","div","2",{"className":"gallery-item","children":["$","img",null,{"src":"/propozice-zavodstrav-next/images/img_03.jpg","alt":"Jídlo Eurogastro"}]}],["$","div","3",{"className":"gallery-item","children":["$","img",null,{"src":"/propozice-zavodstrav-next/images/img_04.jpg","alt":"Pokrmy"}]}],["$","div","4",{"className":"gallery-item","children":["$","img",null,{"src":"/propozice-zavodstrav-next/images/img_05.jpg","alt":"Catering"}]}],["$","div","5",{"className":"gallery-item","children":["$","img",null,{"src":"/propozice-zavodstrav-next/images/img_06.jpg","alt":"Firemní akce"}]}]]}]}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"zXr8qwZPbzFmP04q1NOvX"}
+4:null

@@ -1,0 +1,6 @@
+:HL["/propozice-zavodstrav-next/_next/static/chunks/0vcz6u6sbkanm.css","style"]
+:HL["/propozice-zavodstrav-next/images/img_01.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_02.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_03.jpg","image"]
+:HL["/propozice-zavodstrav-next/images/img_04.jpg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"sluzby","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"zXr8qwZPbzFmP04q1NOvX"}
